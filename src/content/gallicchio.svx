@@ -1,0 +1,9 @@
+---
+title: Dynamical Systems for Efficient Deep Learning
+date: 2023-05-12 13:30
+place: Sala Polifunzionale
+author: Claudio Gallicchio
+role: Ricercatore
+portrait: gallicchio.jpg
+---
+

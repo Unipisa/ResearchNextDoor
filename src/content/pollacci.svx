@@ -1,0 +1,9 @@
+---
+title: Mobility Analytics
+date: 2023-04-28 13:00
+place: Sala Polifunzionale
+author: Laura Pollacci
+role: Ricercatrice
+portrait: pollacci.jpg
+---
+

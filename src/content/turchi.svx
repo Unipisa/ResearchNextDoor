@@ -1,0 +1,8 @@
+---
+title: TBD - To Be Determined
+date: 2023-11-17 13:30
+place: Sala Polifunzionale
+author: Tommaso Turchi
+role: Ricercatore
+---
+

@@ -1,0 +1,9 @@
+---
+title: Sustainable Management of Cloud-IoT Applications
+date: 2023-05-26 13:30
+place: Sala Polifunzionale
+author: Stefano Forti
+role: Ricercatore
+portrait: forti.jpg
+---
+

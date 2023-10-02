@@ -1,0 +1,9 @@
+---
+title: MI(N)LP and Satellite Constellations
+date: 2023-06-09 13:30
+place: Sala Polifunzionale
+author: Luca Mencarelli
+role: Ricercatore
+portrait: mencarelli.jpg
+---
+

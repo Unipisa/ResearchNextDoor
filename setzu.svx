@@ -4,6 +4,6 @@ date: 2023-10-20 13:30
 place: Sala Polifunzionale
 author: Mattia Setzu
 role: Ricercatore
-abstract: Lorem ipsum dolor sit amet, consectetur adipiscing elit. Curabitur iaculis feugiat massa eget venenatis. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nullam massa nisi, pretium scelerisque justo ac, tincidunt aliquet tortor. In at sapien ultrices, gravida ipsum ac, varius lectus. Fusce sagittis lorem non nisl sodales tincidunt. Duis et orci eu felis lacinia elementum.
+abstract: Lorem ipsum dolor sit amet. Consectetur adipiscing elit. Curabitur iaculis feugiat massa eget venenatis. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nullam massa nisi, pretium scelerisque justo ac, tincidunt aliquet tortor. In at sapien ultrices, gravida ipsum ac, varius lectus. Fusce sagittis lorem non nisl sodales tincidunt. Duis et orci eu felis lacinia elementum.
 ---
 

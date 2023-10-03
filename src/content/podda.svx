@@ -4,5 +4,6 @@ date: 2023-11-24 13:30
 place: Sala Polifunzionale
 author: Marco Podda
 role: Ricercatore
+portrait: podda.jpg
 ---
 

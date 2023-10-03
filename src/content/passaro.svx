@@ -4,5 +4,6 @@ date: 2023-11-10 13:30
 place: Sala Polifunzionale
 author: Lucia Passaro
 role: Ricercatrice
+portrait: passaro.jpg
 ---
 

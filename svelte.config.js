@@ -4,25 +4,25 @@ import { mdsvex } from "mdsvex"
 import path from "path"
 
 const config = {
-    extensions: [".svelte", ".md", ".svx"],
-    preprocess: [
-	mdsvex({
-	    extensions: [".md", ".svx"],
-	}),
-	vitePreprocess(),
-    ],
-    kit: {
-	adapter: adapter({
-	    pages: "public",
-	    assets: "public",
-	    fallback: "404.html",
-	    precompress: true,
-	    strict: true,
-	}),
-	alias: {
-	    "$content": path.resolve("./src/content"),
-	},
+  extensions: [".svelte", ".md", ".svx"],
+  preprocess: [
+    mdsvex({
+      extensions: [".md", ".svx"],
+    }),
+    vitePreprocess(),
+  ],
+  kit: {
+    adapter: adapter({
+      pages: "docs",
+      assets: "docs",
+      fallback: "index.html",
+      precompress: true,
+      strict: true,
+    }),
+    alias: {
+      "$content": path.resolve("./src/content"),
     },
+  },
 }
 
 export default config

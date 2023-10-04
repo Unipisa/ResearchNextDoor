@@ -1,10 +1,11 @@
 ---
-title: TBD - To Be Determined
+title: Understanding and collaborating with AI models 
 date: 2023-10-20 13:30
 place: Sala Polifunzionale
 author: Mattia Setzu
 role: Ricercatore
-abstract: Lorem ipsum dolor sit amet. Consectetur adipiscing elit. Curabitur iaculis feugiat massa eget venenatis. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nullam massa nisi, pretium scelerisque justo ac, tincidunt aliquet tortor. In at sapien ultrices, gravida ipsum ac, varius lectus. Fusce sagittis lorem non nisl sodales tincidunt. Duis et orci eu felis lacinia elementum.
+tags: ["#xai", "#humanintheloop"]
+abstract: In this talk, Mattia will briefly present his past and current research interest, spanning from explainable AI to current developments in hybrid systems.
 portrait: setzu.jpg
 ---
 

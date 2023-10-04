@@ -61,6 +61,20 @@
 		</div>`;
 	}
 
+	function formatTags(tags) {
+		let tags_html = "";
+		for (let tag of tags) {
+			tags_html += `<span class="text-yellow-600">${tag}</span> `;
+		}
+		return tags_html;
+	}
+
+	function abstract(entry) {
+		if (entry.metadata.abstract !== undefined) {
+			return `<p>${entry.metadata.abstract}</p>`;
+		}
+	}
+
 	function spotlight(ePath, entry) {
 		return `
 		<div class="ml-4 gap-2 lg:gap-20 flex flex-row flex-wrap">
@@ -76,21 +90,6 @@
 										)} class="m-0 w-full h-full object-cover object-center" /></div>
 					</div>
 				</div>
-				<div class="mt-6">
-					<div class="title-font gap-2 justify-end text-gray-900">
-						<span>
-							<span class="emoji">🗓</span> ${moment(entry.metadata.date).format(
-								"dddd, MMMM Do"
-							)}
-						</span></br>
-						<span>
-							<span class="emoji">⏰</span> ${moment(entry.metadata.date).format("HH:mm")}
-						</span></br>
-						<span>
-							<span class="emoji">📍</span> ${entry.metadata.place}
-						</span></br>
-					</div>
-				</div>
 			</div>
 			<div class="mt-6 md:max-w-lg max-w-xs">
 				<span class="title-font font-bold text-3xl">
@@ -102,9 +101,25 @@
 				<span class="title-font italic text-xl">
 					${entry.metadata.title}
 				</span></br>
-				<p>
-					${entry.metadata.abstract}
+				<p class="mt-1 text-md title">
+					${formatTags(entry.metadata.tags)}
 				</p>
+				${abstract(entry)}
+				<div class="mt-6">
+					<div class="title-font gap-2 justify-end text-gray-900">
+						<div>
+							<span class="emoji">🗓</span> ${moment(entry.metadata.date).format(
+								"dddd, MMMM Do"
+							)}
+						</div>
+						<div>
+							<span class="emoji">⏰</span> ${moment(entry.metadata.date).format("HH:mm")}
+						</div>
+						<div>
+							<span class="emoji">📍</span> ${entry.metadata.place}
+						</div>
+					</div>
+				</div>
 			</div>
 		</div>
 		`;

@@ -1,5 +1,5 @@
 ---
-title: TBD - To Be Determined
+title: Human-AI Co-Creation
 date: 2023-11-17 13:30
 place: Sala Polifunzionale
 author: Tommaso Turchi

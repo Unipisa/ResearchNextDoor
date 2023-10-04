@@ -136,7 +136,7 @@
 
 		<!-- Next Events -->
 		{#if next_entries.length > 0}
-			<h2 class="text-gray-900 title font-bold">Next Events</h2>
+			<h2 class="text-gray-900 title font-bold mb-0">Next Events</h2>
 			<div
 				class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-2"
 			>
@@ -148,7 +148,7 @@
 
 		<!-- Past Events -->
 		{#if past_entries.length > 0}
-			<h2 class="text-gray-900 title">Past Events</h2>
+			<h2 class="text-gray-900 title mb-0">Past Events</h2>
 			<div
 				class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-2"
 			>

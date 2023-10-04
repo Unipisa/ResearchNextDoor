@@ -5,9 +5,8 @@
 <header class="mt-8 ml-4 border-b-2 border-gray-800 w-full">
     <h1 class="title mb-0 font-extrabold">Research Next Door</h1>
     <p class="font-normal mt-1 title">
-        An initiative of the <a href="https://di.unipi.it"
-            >Computer Science Department</a
-        >
+        A seminar series where we get to know researchers working at the
+        <a href="https://di.unipi.it">Computer Science Department</a>
         of the <a href="https://unipi.it">University of Pisa</a>.
     </p>
 </header>

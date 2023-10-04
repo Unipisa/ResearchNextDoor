@@ -12,6 +12,7 @@ const config = {
     vitePreprocess(),
   ],
   kit: {
+    paths: {base: '/ResearchNextDoor'},
     adapter: adapter({
       pages: "docs",
       assets: "docs",

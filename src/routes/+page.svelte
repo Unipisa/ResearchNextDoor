@@ -33,7 +33,7 @@
 
 	function buildEntry(ePath, entry) {
 		return `
-		<div class="p-4 text-gray-900">
+		<div class="p-0 text-gray-900">
 			<div class="flex flex-col">
 				<div>
 					<img src=${getPortrait(
@@ -83,7 +83,7 @@
 					<div class="w-96 h-80 relative">
 						<div class="absolute top-0 left-0 w-64 h-64 border-4 border-black"></div>
 						<div class="absolute top-16 left-16 w-64 h-64 border-4 border-black"></div>
-						<div class="absolute top-8 left-8 w-64 h-64 bg-green-500 border-4 border-black">
+						<div class="absolute top-8 left-8 w-64 h-64 border-4 border-black">
 										<img src=${getPortrait(
 											ePath,
 											entry
@@ -130,7 +130,7 @@
 	<div class="container m-4">
 		<!-- Upcoming -->
 		{#if upcoming}
-			<h2 class="text-gray-900 text-3xl font-bold title">Upcoming</h2>
+			<h2 class="text-gray-900 text-3xl font-bold title mt-5">Upcoming</h2>
 			{@html spotlight(upcoming[0], upcoming[1])}
 		{/if}
 
@@ -138,7 +138,7 @@
 		{#if next_entries.length > 0}
 			<h2 class="text-gray-900 title font-bold mb-0">Next Events</h2>
 			<div
-				class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-2"
+				class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-2"
 			>
 				{#each next_entries as [ePath, entry]}
 					{@html buildEntry(ePath, entry)}
@@ -148,9 +148,9 @@
 
 		<!-- Past Events -->
 		{#if past_entries.length > 0}
-			<h2 class="text-gray-900 title mb-0">Past Events</h2>
+			<h2 class="text-gray-900 title mb-0 mt-5">Past Events</h2>
 			<div
-				class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-2"
+				class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-2"
 			>
 				{#each past_entries as [ePath, entry]}
 					{@html buildEntry(ePath, entry)}

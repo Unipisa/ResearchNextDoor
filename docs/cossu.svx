@@ -5,5 +5,7 @@ place: Sala Polifunzionale
 author: Andrea Cossu
 role: Assegnista di Ricerca
 portrait: cossu.jpg
+tags: ["#plasticity", "#neuralnetworks", "#continuallearning"]
+abstract: Artificial Neural Networks are well-known for their ability to capture and "learn" complex input-output relationships from data. In this short talk, we will explore scenarios where this ability is drastically reduced and we will try to understand what are the reasons behind this loss of plasticity, with particular attention to environments where the data distribution changes over time (continual / lifelong learning).
 ---
 

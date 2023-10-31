@@ -5,5 +5,6 @@ place: Sala Polifunzionale
 author: Silvia Torsi
 role: Ricercatrice
 portrait: torsi.jpg
+tags: ["#softwareengineering", "#prototyping"]
 ---
 

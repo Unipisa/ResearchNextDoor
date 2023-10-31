@@ -72,7 +72,9 @@
 	function abstract(entry) {
 		if (entry.metadata.abstract !== undefined) {
 			return `<p>${entry.metadata.abstract}</p>`;
-		}
+		} else {
+      return "";
+    }
 	}
 
 	function spotlight(ePath, entry) {

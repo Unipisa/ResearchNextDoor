@@ -1,6 +1,6 @@
 ---
 title: Can we generate molecules like text?
-date: 2023-11-24 13:30
+date: 2023-12-15 13:30
 place: Sala Polifunzionale
 author: Marco Podda
 role: Ricercatore

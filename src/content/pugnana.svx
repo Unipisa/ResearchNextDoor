@@ -1,0 +1,10 @@
+---
+title: TBD
+date: 2024-05-31 13:30
+place: TBD
+author: Andrea Pugnana
+role: Ricercatore
+portrait: placeholder.jpg
+tags: []
+---
+

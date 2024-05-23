@@ -1,10 +1,10 @@
 ---
-title: TBD
+title: Topics in Selective Prediction
 date: 2024-05-31 13:30
-place: TBD
+place: Sala Demo
 author: Andrea Pugnana
-role: Ricercatore
-portrait: placeholder.jpg
-tags: []
+role: Post-Doc
+portrait: pugnana.jpg
+tags: ["#ml", "#selectiveprediction"]
 ---
 

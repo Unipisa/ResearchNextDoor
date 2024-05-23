@@ -6,5 +6,6 @@ author: Andrea Pugnana
 role: Post-Doc
 portrait: pugnana.jpg
 tags: ["#ml", "#selectiveprediction"]
+abstract: "With the increasing deployment of Machine Learning (ML) models in many socially sensitive predictive tasks, there is a growing demand for reliable and trustworthy predictions. One way to accomplish these requirements is to allow ML models to abstain from making predictions when there is a high risk of error. Among the different approaches that build abstaining systems, the selective prediction framework adds a selection mechanism to the ML model, which selects those instances for which the model will provide a prediction. Selective prediction aims at balancing the fraction of abstained instances versus the improvement in predictive performance on the selected ones. In my research, I am tackling a few challenges in the Selective Prediction framework."
 ---
 

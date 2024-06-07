@@ -1,10 +1,12 @@
 ---
-title: TBD
+title: Explanation Methods for Sequential Data Models
 date: 2024-06-14 13:30
-place: TBD
+place: Sala Demo
 author: Francesco Spinnato
 role: Ricercatore
-portrait: placeholder.jpg
-tags: []
+portrait: spinnato.jpg
+tags: ["#xai"]
+abstract: "Sequential data is important in areas like healthcare, finance, and transportation, where it supports critical decisions. However, the best models for predicting this data are often hard to understand. In such fields, it's crucial to explain how these models make decisions to build trust between experts and AI systems. Explainable AI (XAI) methods for sequential data can provide valuable insights and improve confidence in machine learning results.
+My research addresses the challenge of explaining sequential data models from three angles: input, output, and explanation. It defines different types of sequential data, such as time series, trajectories, and text, and looks at target variables in both classification and regression tasks. The main focus is on providing explanations, using various visualization techniques to help users understand model predictions."
 ---
 

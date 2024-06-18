@@ -3,7 +3,7 @@ title: Understanding and collaborating with AI models
 date: 2023-10-20 13:30
 place: Sala Polifunzionale
 author: Mattia Setzu
-role: Ricercatore
+role: Researcher
 tags: ["#xai", "#humanintheloop"]
 abstract: In this talk, Mattia will briefly present his past and current research interest, spanning from explainable AI to current developments in hybrid systems.
 portrait: setzu.jpg

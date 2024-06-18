@@ -3,7 +3,7 @@ title: Blockchain
 date: 2023-04-13 13:00
 place: Sala Polifunzionale
 author: Damiano di Francesco Maesa
-role: Ricercatore
+role: Researcher
 portrait: maesa.jpg
 ---
 

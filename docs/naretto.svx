@@ -1,10 +1,11 @@
 ---
-title: TBD
+title: Privacy and Explainability in AI
 date: 2024-06-21 13:30
-place: TBD
+place: Sala Demo
 author: Francesca Naretto
-role: Ricercatore
-portrait: placeholder.jpg
-tags: []
+role: Researcher
+portrait: naretto.jpg
+tags: ["#xai"]
+abstract: "The use of Artificial Intelligence is attracting significant attention. However, the majority of AI models do not address the ethical values: while humans tends to behave accordingly with their ethical considerations, AI algorithms often lack this internal knowledge. In this discussion, we will explore privacy issues associated with AI models. In addition, we will consider the importance of providing explanations for the AI decision making, addressing the issues and challenges that arise from explanations."
 ---
 

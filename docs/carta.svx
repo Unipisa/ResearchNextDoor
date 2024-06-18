@@ -3,7 +3,7 @@ title: Self-Supervised Learning for Computer Vision
 date: 2024-06-07 13:30
 place: Sala Demo
 author: Antonio Carta
-role: Ricercatore
+role: Researcher
 portrait: carta.jpg
 abstract: "Self-Supervised Learning (SSL) methods train a model using unlabeled data by generating their own task and labels (the pretext task). The high accuracy of pretrained models toady is a consequence of large-scale self-supervised pretraining. In this talk, we will discuss contrastive learning, a popular class of SSL methods that learn representations by comparing and contrasting embeddings. We will show the main components of contrastive learning methods and some popular applications. Finally,  we will discuss some of the open challenges in the field."
 tags: ["#ml", "#vision"]

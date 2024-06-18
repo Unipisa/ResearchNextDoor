@@ -3,7 +3,7 @@ title: Human-AI Co-Creation
 date: 2023-11-17 13:30
 place: Sala Polifunzionale
 author: Tommaso Turchi
-role: Ricercatore
+role: Researcher
 portrait: turchi.jpg
 tags: ["#ai", "#humanmachineinterface"]
 ---
